@@ -1,0 +1,6 @@
+@VTGym_HostAddress = http://localhost:5030
+
+GET {{VTGym_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
